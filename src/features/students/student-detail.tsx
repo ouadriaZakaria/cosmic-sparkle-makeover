@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Shell } from "@/components/layout/shell";
 import { useApp } from "@/context/AppContext";
-import { useParams, Link, useLocation } from "wouter";
+import { useParams, Link, useLocation } from "@/lib/wouter-compat";
 import { StatusBadge } from "@/components/shared/StatusBadge";
 import { EntityLink } from "@/components/shared/EntityLink";
 import { 

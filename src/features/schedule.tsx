@@ -3,7 +3,7 @@ import { Shell } from "@/components/layout/shell";
 import { useApp } from "@/context/AppContext";
 import { Calendar as CalendarIcon, ChevronLeft, ChevronRight, Plus, Filter } from "lucide-react";
 import { AddScheduleSlotModal } from "@/components/modals/AddScheduleSlotModal";
-import { useLocation } from "wouter";
+import { useLocation } from "@/lib/wouter-compat";
 
 export default function Schedule() {
   const { scheduleSlots, classes, classrooms, subjects, teachers } = useApp();

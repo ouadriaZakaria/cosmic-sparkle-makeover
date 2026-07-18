@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Shell } from "@/components/layout/shell";
 import { useApp } from "@/context/AppContext";
 import { FileCheck, Plus, ChevronDown, ChevronUp } from "lucide-react";
-import { Link } from "wouter";
+import { Link } from "@/lib/wouter-compat";
 import { AddExamModal } from "@/components/modals/AddExamModal";
 import { EnterResultsModal } from "@/components/modals/EnterResultsModal";
 import { EntityLink } from "@/components/shared/EntityLink";

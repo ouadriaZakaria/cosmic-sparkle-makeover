@@ -3,11 +3,11 @@ import { useApp } from "@/context/AppContext";
 import { Plus, Trash2, Printer, Search } from "lucide-react";
 import { StatusBadge } from "@/components/shared/StatusBadge";
 import { EntityLink } from "@/components/shared/EntityLink";
-import { Link } from "wouter";
+import { Link } from "@/lib/wouter-compat";
 import { AddTeacherModal } from "@/components/modals/AddTeacherModal";
 import { useState } from "react";
 import { DeleteConfirmModal } from "@/components/modals/DeleteConfirmModal";
-import { useLocation } from "wouter";
+import { useLocation } from "@/lib/wouter-compat";
 import { useToast } from "@/hooks/use-toast";
 
 export default function TeachersList() {

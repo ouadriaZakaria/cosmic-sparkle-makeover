@@ -3,7 +3,7 @@ import { Shell } from "@/components/layout/shell";
 import { useApp } from "@/context/AppContext";
 import { Search, UserPlus, Filter, Phone, Mail } from "lucide-react";
 import { StatusBadge } from "@/components/shared/StatusBadge";
-import { Link } from "wouter";
+import { Link } from "@/lib/wouter-compat";
 import { EmptyState } from "@/components/shared/EmptyState";
 import { AddStudentModal } from "@/components/modals/AddStudentModal";
 

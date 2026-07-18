@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Search, User, Building, Palette, Globe, LogOut, Bell } from "lucide-react";
-import { useLocation } from "wouter";
+import { useLocation } from "@/lib/wouter-compat";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { useApp } from "@/context/AppContext";
 import { useToast } from "@/hooks/use-toast";

@@ -2,7 +2,7 @@ import { Shell } from "@/components/layout/shell";
 import { useApp } from "@/context/AppContext";
 import { Bell, Check, CheckCircle2, AlertCircle, Calendar, CreditCard, Users, Settings, FileCheck } from "lucide-react";
 import { useState } from "react";
-import { useLocation } from "wouter";
+import { useLocation } from "@/lib/wouter-compat";
 
 export default function Notifications() {
   const { notifications, markNotificationRead, markAllNotificationsRead } = useApp();

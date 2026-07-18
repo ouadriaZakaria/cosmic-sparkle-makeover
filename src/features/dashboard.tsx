@@ -4,7 +4,7 @@ import { useApp } from "@/context/AppContext";
 import { Users, BookOpen, Clock, AlertCircle, TrendingUp, DoorOpen } from "lucide-react";
 import { StatusBadge } from "@/components/shared/StatusBadge";
 import { EntityLink } from "@/components/shared/EntityLink";
-import { Link, useLocation } from "wouter";
+import { Link, useLocation } from "@/lib/wouter-compat";
 import { AddStudentModal } from "@/components/modals/AddStudentModal";
 import { PaymentModal } from "@/components/modals/PaymentModal";
 

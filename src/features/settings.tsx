@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Shell } from "@/components/layout/shell";
 import { useApp } from "@/context/AppContext";
 import { useToast } from "@/hooks/use-toast";
-import { useSearch } from "wouter";
+import { useSearch } from "@/lib/wouter-compat";
 
 export default function Settings() {
   const { orgSettings, updateOrgSettings } = useApp();

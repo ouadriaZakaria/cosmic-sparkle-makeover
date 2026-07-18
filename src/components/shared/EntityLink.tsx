@@ -1,4 +1,4 @@
-import { Link } from "wouter";
+import { Link } from "@/lib/wouter-compat";
 import { cn } from "@/lib/utils";
 
 interface EntityLinkProps {

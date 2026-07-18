@@ -2,7 +2,7 @@ import { Shell } from "@/components/layout/shell";
 import { useApp } from "@/context/AppContext";
 import { DoorOpen, MonitorPlay, Users } from "lucide-react";
 import { StatusBadge } from "@/components/shared/StatusBadge";
-import { Link } from "wouter";
+import { Link } from "@/lib/wouter-compat";
 import { useState } from "react";
 import { AddClassroomModal } from "@/components/modals/AddClassroomModal";
 import type { Classroom } from "@/types";

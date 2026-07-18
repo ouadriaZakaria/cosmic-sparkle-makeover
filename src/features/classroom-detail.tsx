@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Shell } from "@/components/layout/shell";
 import { useApp } from "@/context/AppContext";
-import { useParams, Link } from "wouter";
+import { useParams, Link } from "@/lib/wouter-compat";
 import { ArrowLeft, Users, DoorOpen, MonitorPlay, Calendar as CalendarIcon } from "lucide-react";
 import { StatusBadge } from "@/components/shared/StatusBadge";
 import { EntityLink } from "@/components/shared/EntityLink";
