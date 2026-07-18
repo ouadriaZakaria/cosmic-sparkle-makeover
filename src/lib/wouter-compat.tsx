@@ -25,11 +25,12 @@ export const Link = forwardRef<HTMLAnchorElement, LinkProps>(function Link(
   const target = href ?? to ?? "/";
   // Fall back to a plain <a> for typed-safety escape; the app was designed
   // with runtime string URLs so this is intentional.
+  const anyProps = rest as Record<string, unknown>;
   return (
     <TsrLink
       ref={ref as never}
       to={target as never}
-      {...(rest as never)}
+      {...anyProps}
     >
       {children}
     </TsrLink>
