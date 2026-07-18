@@ -95,7 +95,7 @@ export default function StudentDetail() {
             <div><span style={{ color: '#64748b' }}>N° Étudiant : </span><strong>{student.id}</strong></div>
             <div><span style={{ color: '#64748b' }}>Statut : </span><strong style={{ textTransform: 'capitalize' }}>{student.status}</strong></div>
             <div><span style={{ color: '#64748b' }}>Nom complet : </span><strong>{student.firstName} {student.lastName}</strong></div>
-            <div><span style={{ color: '#64748b' }}>Sexe : </span><strong>{student.gender === 'M' ? 'Masculin' : 'Féminin'}</strong></div>
+            <div><span style={{ color: '#64748b' }}>Sexe : </span><strong>{student.gender === 'male' ? 'Masculin' : 'Féminin'}</strong></div>
             <div><span style={{ color: '#64748b' }}>Date de naissance : </span><strong>{new Date(student.dateOfBirth).toLocaleDateString('fr-FR')}</strong></div>
             <div><span style={{ color: '#64748b' }}>Âge : </span><strong>{age} ans</strong></div>
             {student.phone && <div><span style={{ color: '#64748b' }}>Téléphone : </span><strong>{student.phone}</strong></div>}
