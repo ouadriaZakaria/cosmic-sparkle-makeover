@@ -1,4 +1,4 @@
-import { Link, useRouterState } from "@tanstack/react-router";
+import { useRouterState } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 import {
   LayoutGrid,
@@ -41,9 +41,9 @@ function NavGroup({ title, items, currentPath }: { title: string; items: NavItem
           const Icon = item.icon;
           const active = currentPath === item.to;
           return (
-            <Link
+            <a
               key={item.to}
-              to={item.to}
+              href={item.to}
               className={`group flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors ${
                 active
                   ? "bg-sidebar-accent text-sidebar-accent-foreground"
@@ -57,7 +57,7 @@ function NavGroup({ title, items, currentPath }: { title: string; items: NavItem
                   {item.badge}
                 </span>
               ) : null}
-            </Link>
+            </a>
           );
         })}
       </nav>
