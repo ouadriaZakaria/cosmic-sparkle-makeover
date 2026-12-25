@@ -10,7 +10,6 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
-import { reportLovableError } from "../lib/lovable-error-reporting";
 import { AppProvider } from "@/context/AppContext";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Toaster } from "@/components/ui/toaster";
@@ -41,7 +40,6 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
-    reportLovableError(error, { boundary: "tanstack_root_error_component" });
   }, [error]);
 
   return (
@@ -89,8 +87,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Tableau de bord — Tutoring SaaS" },
       { name: "twitter:description", content: "Gestion complète de centre de soutien scolaire : étudiants, enseignants, classes, paiements." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8f039199-1b07-4435-a564-87ac4fea0dc4/id-preview-a7f627d2--e95d66b1-891b-487b-954a-450f5e54f0bf.lovable.app-1784333838381.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8f039199-1b07-4435-a564-87ac4fea0dc4/id-preview-a7f627d2--e95d66b1-891b-487b-954a-450f5e54f0bf.lovable.app-1784333838381.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
